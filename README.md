@@ -19,7 +19,7 @@ AI skills for Chinese language learning, teaching and assessment. Practical work
 | EDU-001 | [TOCFL A1 閱讀自學測驗](skills/cloudquill-tocfl-a1-practice/README.md) | TOCFL A1 Reading Practice | Upcoming / 待發布 |
 | EDU-002 | [TOCFL A2 閱讀自學測驗](skills/cloudquill-tocfl-a2-practice/README.md) | TOCFL A2 Reading Practice | Upcoming / 待發布 |
 | EDU-003 | [華語初級閱讀教材生成（含插圖）](skills/cloudquill-beginner-reading-material/README.md) | Beginner Chinese Reading Material | Upcoming / 待發布 |
-| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **Released (RC) / 已公開（候選版）** |
+| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **Released (RC) / 已公開** |
 
 ## Available download / 現已開放下載
 
