@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use these skills in research or teaching, please cite the exact released
+  skill and version.
+title: CloudQuill Chinese Language Education Skills
+type: software
+authors:
+- family-names: Hsieh
+  given-names: Chi-Yi
+  affiliation: TCFL/ TCSL NKNU
