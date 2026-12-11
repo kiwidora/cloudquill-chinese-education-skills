@@ -2,14 +2,11 @@
 
 **CloudQuill 雲中語｜華語教育 AI 技能資源庫**
 
-發布者：CloudQuill。作者：Hsieh, Chi-Yi（謝奇懿）；機構署名：TCFL/ TCSL NKNU（僅為作者署名資訊，不表示機構背書）。
+發布者：CloudQuill。作者：Hsieh, Chi-Yi（謝奇懿）；機構署名：TCFL/ TCSL NKNU（高雄師範大學華語文教學研究所）。
 
-Publisher: CloudQuill. Author: Hsieh, Chi-Yi (謝奇懿). Author affiliation: TCFL/ TCSL NKNU (attribution only, no institutional endorsement).
+Publisher: CloudQuill. Author: Hsieh, Chi-Yi (謝奇懿). Author affiliation: TCFL/ TCSL NKNU.
 
 Repository: `cloudquill-chinese-education-skills`
-
-> Repository documentation draft — not an approved public release.  
-> 此為 GitHub 專案文件草稿；目前沒有已核准的公開安裝包。
 
 AI skills for Chinese language learning, teaching and assessment. Practical workflows for nonnative learners and educators, with explicit quality checks, bounded revision and clear limits.
 
@@ -22,13 +19,13 @@ AI skills for Chinese language learning, teaching and assessment. Practical work
 | EDU-001 | [TOCFL A1 閱讀自學測驗](skills/cloudquill-tocfl-a1-practice/README.md) | TOCFL A1 Reading Practice | In review / 待發布 |
 | EDU-002 | [TOCFL A2 閱讀自學測驗](skills/cloudquill-tocfl-a2-practice/README.md) | TOCFL A2 Reading Practice | In review / 待發布 |
 | EDU-003 | [華語初級閱讀教材生成（含插圖）](skills/cloudquill-beginner-reading-material/README.md) | Beginner Chinese Reading Material | In review / 待發布 |
-| EDU-004 | [中文錯別字檢查](skills/cloudquill-chinese-typo-check/README.md) | Chinese Typo Check | In review / 待發布 |
+| EDU-004 | [中文錯別字檢查](skills/cloudquill-chinese-typo-check/README.md) | Chinese Typo Check | In review / 已發布 |
 
 ## Installation / 安裝
 
-After a skill is approved, download its individual `skill.zip` asset from GitHub Releases. Do not upload this repository's automatically generated Source code ZIP as a skill. Eligible ChatGPT workspaces can upload a custom skill via Plugins → Skills → Add → Upload from your computer. Check permissions, platform scans, required Python/image capabilities and the displayed version. Other hosts and unrestricted account types are not certified.
+After a skill is approved, download its individual `skill_id_vision.zip` asset from GitHub Releases. Do not upload this repository's automatically generated Source code ZIP as a skill. Eligible ChatGPT workspaces can upload a custom skill via Plugins → Skills → Add → Upload from your computer. Check permissions, platform scans, required Python/image capabilities and the displayed version. Other hosts and unrestricted account types are not certified.
 
-各項技能正式核准後，從該項 GitHub Release 下載單一 `skill.zip`，再到具備自訂技能上傳權限的 ChatGPT 安裝。GitHub 整庫原始碼 ZIP 不是單一技能安裝包。各宿主與帳號權限、圖片及程式能力可能不同。
+各項技能正式核准後，從該項 GitHub Release 下載單一 `skill_id_版本.zip`，再到具備自訂技能上傳權限的 ChatGPT 安裝。GitHub 整庫原始碼 ZIP 不是單一技能安裝包。各宿主與帳號權限、圖片及程式能力可能不同。
 
 ## Quality and privacy / 品質及資料保護
 
