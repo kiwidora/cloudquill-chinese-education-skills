@@ -21,7 +21,7 @@ AI skills for Chinese language learning, teaching and assessment. Practical work
 | EDU-001 | [TOCFL A1 閱讀自學測驗](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-001-v1.0.1-rc.4) | TOCFL A1 Reading Practice | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-002 | [TOCFL A2 閱讀自學測驗](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-002-v1.0.1-rc.4) | TOCFL A2 Reading Practice | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-003 | [華語初級閱讀教材生成（含插圖）](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-003-v1.0.1-rc.4) | Beginner Chinese Reading Material | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
-| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開（候選版）** |
+| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開** |
 
 ## Available download / 現已開放下載
 
@@ -56,7 +56,7 @@ AI skills for Chinese language learning, teaching and assessment. Practical work
 **Version / 版本:** `1.0.1-rc.4`  
 **License / 授權:** MIT (original work / 原創內容); CC BY (TBCL-derived vocabulary / 加工詞表; see NOTICE)
 
-依主題、字數及程度生成繁體短文、一幅黑白線條插圖和三類詞彙分析。
+依主題、字數及程度生成繁體短文、插圖和詞彙分析。
 
 **Beginner Chinese Reading Material** — Generate a Traditional Chinese beginner passage, one line-art illustration and a three-category vocabulary audit from a topic and length.
 
@@ -103,11 +103,6 @@ No coding, local Python installation or API key is required for these web-based 
 | [Gemini](https://gemini.google.com/) | Eligible accounts with Skills enabled / 已開通技能的符合資格帳號 | Eligible accounts with Skills enabled / 已開通技能的符合資格帳號 | Download the CloudQuill Skills ZIP; unzip and upload the folder if required / 下載 CloudQuill Skills ZIP 檔，依平台要求直接上傳或解壓縮後上傳資料夾 |
 | [Muse (Meta)](https://muse.ai/) | Limited free usage / 免費額度（依地區） | Optional / 可選付費 | Download the CloudQuill Skills ZIP and try uploading the skill / 下載 CloudQuill Skills ZIP 檔後，嘗試上傳至 Muse（依帳號功能及上傳格式） |
 | [ChatGPT](https://chatgpt.com/) | Skill ZIP installation unavailable / 暫不支援技能 ZIP 安裝 | Eligible Business, Enterprise, Healthcare, Edu / 符合資格的工作區 | Download the CloudQuill Skills ZIP and upload it to the AI platform / 下載 CloudQuill Skills ZIP 檔後，直接上傳至 AI 平台 |
-
-平台功能依 2026-12-12 查閱之官方說明及使用者查核資訊整理，並非 CloudQuill 跨平台實機驗收結果。Muse 的自訂技能上傳功能係依作者查核回報列入，實際 ZIP 格式及功能仍須確認。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
-
-Platform capabilities are based on official documentation consulted on 2026-12-12 and user-reported availability, not on completed CloudQuill end-to-end tests across all platforms. Muse custom-skill upload is included based on the author’s report; acceptance of this ZIP and full functionality still need testing. Free usage limits, regions, account eligibility, workspace permissions and rollouts may differ. A ChatGPT Plus or Pro subscription alone does not guarantee access to skill ZIP installation.
-
 
 ### Image-based skills / 含圖片技能注意事項
 
@@ -159,12 +154,6 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 
 [官方使用說明 / Official usage information](https://www.meta.com/help/superintelligence/1331373868832401/) · [官方技能說明 / Official skill information](https://www.meta.com/en-gb/help/superintelligence/2797651547267109/)
 
-### EDU-004 only: If upload is unavailable / EDU-004 無法上傳技能時
-
-若帳號沒有技能上傳功能、檔案格式不相容或無法完整執行技能，可在一般 AI 對話（包括免費 ChatGPT）中貼上以下指令，再輸入待檢查的中文短文。這是簡化試用，不等同安裝完整技能。/ If skill upload is unavailable, the file format is unsupported, or the full skill cannot run, paste the following prompt into an ordinary AI chat (including free ChatGPT), then provide a short Chinese text. This is a limited trial, not equivalent to installing the full skill.
-
-> 只檢查中文錯別字。依上下文判斷有充分證據的漢字錯誤，僅作最小必要的等長漢字替換；保留繁簡字體、合法地區用字、專有名詞、引用、原意及格式。不要改寫、潤飾、翻譯或校正文法。以「原文錯別字｜建議正字」兩欄表格呈現；不確定的項目不當作確定錯字。只有完成全部核讀且無確定或未解決的錯誤時才回覆 No typos。若不能完整核讀，請說明限制。此方式不具備完整技能的程式驗證，不得宣稱已執行程式檢查。
-
 ### EDU-004 example / EDU-004 使用範例
 
 安裝或啟用後，直接輸入：/ Once installed or enabled, try:
@@ -178,7 +167,7 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 | 以經 | 已經 |
 | 努立 | 努力 |
 
-> **Compatibility / 相容性說明：** EDU-004 的 ZIP 與本機程式結構檢查已完成；Claude、Gemini、Muse 的完整安裝／功能驗收尚未完成。長文或多篇文本的完整驗證須具備相應的程式執行能力，未執行驗證時必須說明限制。未發布的 EDU-001～003 仍需分別確認詞表、圖片及程式能力，不能由 EDU-004 的結果推定相容性。 / Package and local structural checks are complete. Full platform-specific installation and functional acceptance on Claude, Gemini and Muse are not yet complete. Long or multi-text review requires suitable code execution for full validation; disclose any limitations. EDU-001–003 require separate compatibility checks, including vocabulary, images and code where applicable.
+> **Compatibility / 相容性說明：
 
 ## Quality and privacy / 品質及資料保護
 
