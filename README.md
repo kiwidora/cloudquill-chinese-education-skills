@@ -9,8 +9,7 @@ Publisher: CloudQuill. Author: Hsieh, Chi-Yi (謝奇懿). Author affiliation: TC
 Repository: `cloudquill-chinese-education-skills`
 
 AI skills for Chinese language learning, teaching and assessment. Practical workflows for nonnative learners and educators, with explicit quality checks, bounded revision and clear limits.
-
-以華語作為第二語言或外語的教與學為核心，建立可持續擴充、可重複使用的 AI 技能。以語言學及華語教學需求為出發點，透過生成、檢查、修訂及必要的程式驗證提高輸出可追溯性；不把技術檢查等同語言或測量效度。
+(以華語作為第二語言或外語的教與學為核心，建立可持續擴充、可重複使用的 AI 技能。以語言學及華語教學需求為出發點，透過生成、檢查、修訂及必要的程式驗證提高輸出可追溯性；不把技術檢查等同語言或測量效度。)
 
 ## Skills / 技能目錄
 
@@ -40,18 +39,13 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 
 ## Quick start / 快速安裝與使用（免程式設計）
 
-本資源庫面向華語學習者、教師及文學院學生。不需要學習程式設計、安裝 Python 或申請 API Key，即可嘗試以下網頁操作方式。
+本資源庫以華語學習者、教師及文學院學生為對象，不需要學習程式設計、安裝 Python 或申請 API Key，即可嘗試。本頁面下方有各平台之詳細操作方式說明。
 
-**簡單三步驟：下載 → 上傳 → 開始使用**
-
-1. 下載上方 CloudQuill Skills ZIP 檔（目前開放 EDU-004：`skill_edu004_1.0.1.zip`）。
-2. 在支援技能上傳的 AI 平台中，依下方步驟直接上傳 ZIP 檔；若平台要求資料夾，則先解壓縮再上傳。
+**Three easy steps: Download → Upload → Use**（簡單三步驟：下載 → 上傳 → 開始使用）
+1. 下載本平台 CloudQuill 的 Skills ZIP 檔（如:EDU-004：`skill_edu004_1.0.1.zip`）。
+2. 在支援技能上傳的 AI 平台 (如：Claude, Gemini, ChatGPT)中，依下方步驟直接上傳 ZIP 檔；若平台無法接受壓縮檔，則先解壓縮再上傳。
 3. 開啟新對話，告訴 AI 要使用哪一項 CloudQuill 技能，再輸入您的文本。
-
-請下載技能專用 ZIP 檔，而非 GitHub 自動生成的 Source code ZIP。尚不支援技能檔案上傳的 AI 平台，可參考下方指令試用方式。
-
-**Three easy steps: Download → Upload → Use**
-
+   
 No coding, local Python installation or API key is required for these web-based methods. Download the CloudQuill Skills ZIP linked above, upload it through the supported AI platform's skill upload menu (unzip first if a folder is required), and start a new chat to request the CloudQuill skill. Do not use GitHub's automatically generated source-code ZIP. If skill upload is unavailable, try the limited prompt-based method below.
 
 ### Platforms and plans / 平台與帳號方案
@@ -60,10 +54,10 @@ No coding, local Python installation or API key is required for these web-based 
 |---|---|---|---|
 | [Claude](https://claude.ai/) | Yes / 支援 | Pro, Max, Ultra, Team, Enterprise | Download the CloudQuill Skills ZIP and upload it to the AI platform / 下載 CloudQuill Skills ZIP 檔後，直接上傳至 AI 平台 |
 | [Gemini](https://gemini.google.com/) | Eligible accounts with Skills enabled / 已開通技能的符合資格帳號 | Eligible accounts with Skills enabled / 已開通技能的符合資格帳號 | Download the CloudQuill Skills ZIP; unzip and upload the folder if required / 下載 CloudQuill Skills ZIP 檔，依平台要求直接上傳或解壓縮後上傳資料夾 |
-| [Muse (Meta)](https://muse.ai/) | Limited free usage / 免費額度（依地區） | Optional / 可選付費 | Try using the example prompt / 貼上指令試用；ZIP 上傳功能尚未確認 |
+| [Muse (Meta)](https://muse.ai/) | Limited free usage / 免費額度（依地區） | Optional / 可選付費 | Download the CloudQuill Skills ZIP; unzip and upload the folder if required / 下載 CloudQuill Skills ZIP 檔，依平台要求直接上傳或解壓縮後上傳資料夾|
 | [ChatGPT](https://chatgpt.com/) | Skill ZIP installation unavailable / 暫不支援技能 ZIP 安裝 | Eligible Business, Enterprise, Healthcare, Edu / 符合資格的工作區 | Download the CloudQuill Skills ZIP and upload it to the AI platform / 下載 CloudQuill Skills ZIP 檔後，直接上傳至 AI 平台 |
 
-平台功能依 2026-12-12 查閱之官方說明整理，並非 EDU-004 跨平台實機驗收結果。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
+平台功能依 2026-12-12 查閱之官方說明整理。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
 
 Platform capabilities are based on official documentation consulted on 2026-12-12, not on completed EDU-004 end-to-end tests across all platforms. Free usage limits, regions, account eligibility, workspace permissions and rollouts may differ. A ChatGPT Plus or Pro subscription alone does not guarantee access to skill ZIP installation.
 
