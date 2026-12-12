@@ -16,10 +16,10 @@ AI skills for Chinese language learning, teaching and assessment. Practical work
 
 | ID | 中文 | English | Version / 版本 | Status |
 |---|---|---|---|---|
-| EDU-001 | [TOCFL A1 閱讀自學測驗](skills/cloudquill-tocfl-a1-practice/README.md) | TOCFL A1 Reading Practice | — | Upcoming / 待發布 |
-| EDU-002 | [TOCFL A2 閱讀自學測驗](skills/cloudquill-tocfl-a2-practice/README.md) | TOCFL A2 Reading Practice | — | Upcoming / 待發布 |
-| EDU-003 | [華語初級閱讀教材生成（含插圖）](skills/cloudquill-beginner-reading-material/README.md) | Beginner Chinese Reading Material | — | Upcoming / 待發布 |
-| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開** |
+| EDU-001 | TOCFL A1 閱讀自學測驗 | TOCFL A1 Reading Practice | — | Upcoming / 待發布 |
+| EDU-002 | TOCFL A2 閱讀自學測驗 | TOCFL A2 Reading Practice | — | Upcoming / 待發布 |
+| EDU-003 | 華語初級閱讀教材生成（含插圖） | Beginner Chinese Reading Material | — | Upcoming / 待發布 |
+| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開（候選版）** |
 
 ## Available download / 現已開放下載
 
@@ -38,11 +38,93 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 
 `rc` denotes a release candidate. / `rc` 表示公開發布候選版本，並非正式穩定版。
 
-## Installation / 安裝
+## Quick start / 快速安裝與使用（免程式設計）
 
-Download the individual installation ZIP of an available skill from its GitHub Release. For EDU-004, use `skill_edu004_1.0.1.zip`. Do not upload this repository's automatically generated Source code ZIP as a skill. Eligible ChatGPT workspaces can upload a custom skill via Plugins → Skills → Add → Upload from your computer. Check the displayed version, permissions and required runtime capabilities. Availability may vary by host and account.
+本資源庫面向華語學習者、教師及文學院學生。不需要學習程式設計、安裝 Python 或申請 API Key，即可嘗試以下網頁操作方式。
 
-請由已公開技能的 GitHub Release 下載對應的獨立 ZIP 安裝包（EDU-004：`skill_edu004_1.0.1.zip`），再到具備自訂技能上傳權限的 ChatGPT，依「外掛程式 → 技能 → 新增 → 從電腦上傳」安裝。請確認顯示的版本、帳號權限及所需執行能力。GitHub 自動生成的 Source code ZIP 並非單一技能安裝包。各宿主與帳號支援情形可能不同。
+**簡單三步驟：下載 → 上傳 → 開始使用**
+
+1. 下載上方 CloudQuill Skills ZIP 檔（目前開放 EDU-004：`skill_edu004_1.0.1.zip`）。
+2. 在支援技能上傳的 AI 平台中，依下方步驟直接上傳 ZIP 檔；若平台要求資料夾，則先解壓縮再上傳。
+3. 開啟新對話，告訴 AI 要使用哪一項 CloudQuill 技能，再輸入您的文本。
+
+請下載技能專用 ZIP 檔，而非 GitHub 自動生成的 Source code ZIP。尚不支援技能檔案上傳的 AI 平台，可參考下方指令試用方式。
+
+**Three easy steps: Download → Upload → Use**
+
+No coding, local Python installation or API key is required for these web-based methods. Download the CloudQuill Skills ZIP linked above, upload it through the supported AI platform's skill upload menu (unzip first if a folder is required), and start a new chat to request the CloudQuill skill. Do not use GitHub's automatically generated source-code ZIP. If skill upload is unavailable, try the limited prompt-based method below.
+
+### Platforms and plans / 平台與帳號方案
+
+| AI platform / 平台 | Free / 免費 | Paid / 付費 | Method / 使用方式 |
+|---|---|---|---|
+| [Claude](https://claude.ai/) | Yes / 支援 | Pro, Max, Ultra, Team, Enterprise | Download the CloudQuill Skills ZIP and upload it to the AI platform / 下載 CloudQuill Skills ZIP 檔後，直接上傳至 AI 平台 |
+| [Gemini](https://gemini.google.com/) | Eligible accounts with Skills enabled / 已開通技能的符合資格帳號 | Eligible accounts with Skills enabled / 已開通技能的符合資格帳號 | Download the CloudQuill Skills ZIP; unzip and upload the folder if required / 下載 CloudQuill Skills ZIP 檔，依平台要求直接上傳或解壓縮後上傳資料夾 |
+| [Muse (Meta)](https://muse.ai/) | Limited free usage / 免費額度（依地區） | Optional / 可選付費 | Try using the example prompt / 貼上指令試用；ZIP 上傳功能尚未確認 |
+| [ChatGPT](https://chatgpt.com/) | Skill ZIP installation unavailable / 暫不支援技能 ZIP 安裝 | Eligible Business, Enterprise, Healthcare, Edu / 符合資格的工作區 | Download the CloudQuill Skills ZIP and upload it to the AI platform / 下載 CloudQuill Skills ZIP 檔後，直接上傳至 AI 平台 |
+
+平台功能依 2026-12-12 查閱之官方說明整理，並非 EDU-004 跨平台實機驗收結果。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
+
+Platform capabilities are based on official documentation consulted on 2026-12-12, not on completed EDU-004 end-to-end tests across all platforms. Free usage limits, regions, account eligibility, workspace permissions and rollouts may differ. A ChatGPT Plus or Pro subscription alone does not guarantee access to skill ZIP installation.
+
+### 1. Claude — 免費或付費 / Free or paid
+
+1. 開啟 [Claude](https://claude.ai/)，登入帳號。/ Sign in to Claude.
+2. 在 Settings → Capabilities 啟用程式碼執行及檔案建立（新版可能顯示 Create and edit files）。/ Enable code execution and file creation in Settings → Capabilities.
+3. 開啟 [Plugins](https://claude.ai/plugins) → Add → Upload plugin，選擇下載的技能 ZIP。若仍使用舊介面，則選 Customize → Skills → Create skill → Upload a skill。/ Upload the skill ZIP via Plugins, or use the older Customize → Skills upload flow.
+4. 啟用技能後開啟新對話，輸入下方的使用範例。/ Enable the skill, start a new chat and try the example below.
+
+[官方操作說明 / Official guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+### 2. Gemini — 符合資格的免費或付費帳號 / Eligible free or paid accounts
+
+Gemini 已逐步將 Gems 轉為 Skills；若您的個人 Google 帳號已開通 Skills，且符合年齡（18 歲以上）等條件，即可嘗試。依新版說明，請確認 Keep Activity 已開啟。學校或工作帳號的轉換與功能開放進度可能不同。
+
+Gemini is transitioning from Gems to Skills. Try the following if Skills is available in your eligible personal Google Account (age 18+, with Keep Activity enabled as required). Work and school accounts may have different rollout schedules.
+
+1. 使用電腦瀏覽器登入 [Gemini](https://gemini.google.com/)。/ Open Gemini on a computer.
+2. 在側邊欄選 Customize（自訂）→ Skills（技能），選擇 Create → Upload。/ Open Customize → Skills and choose the upload option.
+3. 先嘗試上傳技能 ZIP；若不接受，解壓縮後選擇內含 `SKILL.md` 的 `cloudquill-chinese-typo-check` 資料夾。/ Try the ZIP; if it is not accepted, unzip it and upload the skill folder containing `SKILL.md`.
+4. 確認名稱、檔案及權限，建立並啟用技能，再以技能名稱或對話要求使用。/ Review and enable the skill, then ask Gemini to use it in chat.
+
+若沒有 Skills 選項、檔案匯入失敗，或無法執行內附的驗證程式，請不要視為安裝成功；可先使用 Claude，或採下方短文指令試用方式。/ If Skills is unavailable, import fails or the bundled validator cannot run, use Claude or the limited prompt-based trial below instead.
+
+[官方技能操作說明 / Official Skills guide](https://support.google.com/gemini/answer/17094296?hl=en-FJ) · [Gems 轉換說明 / Gems-to-Skills transition](https://support.google.com/gemini/answer/18560919?hl=zh-Hant)
+
+### 3. ChatGPT — 符合資格的工作區 / Eligible workspaces
+
+1. 登入已開通 Skills 的 [ChatGPT](https://chatgpt.com/) 工作區。/ Sign in to an eligible workspace with Skills enabled.
+2. 由 Plugins（外掛程式）→ Skills（技能）→ Add（新增）→ Upload from your computer（從電腦上傳），選擇技能 ZIP。/ Upload the skill ZIP via Plugins → Skills → Add.
+3. 確認掃描與啟用狀態，開啟對話並要求使用該技能。/ Check its scan and installation status, then request the skill in chat.
+
+[官方操作說明 / Official guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+### 4. Muse (Meta) — 免費額度下的指令試用 / Prompt-based trial within free allowance
+
+Muse 有免費用量，但各地區及帳號的開放情形可能不同。目前尚未確認 Muse 網頁版或 App 能直接上傳並安裝本專案的 ZIP 檔，因此僅提供短文指令試用方式，不宣稱與完整 Skill 等效。免費 ChatGPT 或其他一般對話型 AI 也可使用這個簡化方式。
+
+Muse has a free usage allowance where available. Direct upload and installation of this ZIP in the Muse web or mobile app have not been verified. The following short-text prompt is a limited trial, not equivalent to installing the full skill. It can also be tried in ordinary free ChatGPT or other chat assistants.
+
+開啟 [Muse](https://muse.ai/) 並貼上以下指令，再貼上待檢查的中文短文。/ Open Muse, paste this prompt, then provide a short Chinese text.
+
+> 只檢查中文錯別字。依上下文判斷有充分證據的漢字錯誤，僅作最小必要的等長漢字替換；保留繁簡字體、合法地區用字、專有名詞、引用、原意及格式。不要改寫、潤飾、翻譯或校正文法。以「原文錯別字｜建議正字」兩欄表格呈現；不確定的項目不當作確定錯字。只有完成全部核讀且無確定或未解決的錯誤時才回覆 No typos。若不能完整核讀，請說明限制。此方式不具備完整技能的程式驗證，不得宣稱已執行程式檢查。
+
+[官方免費方案說明 / Official usage information](https://www.meta.com/help/superintelligence/1331373868832401/) · [官方技能說明 / Official skill information](https://www.meta.com/en-gb/help/superintelligence/2797651547267109/)
+
+### Example / 使用範例
+
+安裝或啟用後，直接輸入：/ Once installed or enabled, try:
+
+> 請使用 CloudQuill 中文錯別字檢查技能，只檢查錯別字：我以經完成今天的作業，明天會繼續努立學習。
+
+預期範例輸出（非實測紀錄）：/ Illustrative expected output (not a test result):
+
+| 原文錯別字 | 建議正字 |
+|---|---|
+| 以經 | 已經 |
+| 努立 | 努力 |
+
+> **Compatibility / 相容性說明：** EDU-004 的 ZIP 與本機程式結構檢查已完成；Claude、Gemini、Muse 的完整安裝／功能驗收尚未完成。長文或多篇文本的完整驗證須具備相應的程式執行能力，未執行驗證時必須說明限制。未發布的 EDU-001～003 仍需分別確認詞表、圖片及程式能力，不能由 EDU-004 的結果推定相容性。 / Package and local structural checks are complete. Full platform-specific installation and functional acceptance on Claude, Gemini and Muse are not yet complete. Long or multi-text review requires suitable code execution for full validation; disclose any limitations. Upcoming EDU-001–003 require separate compatibility checks, including vocabulary, images and code where applicable.
 
 ## Quality and privacy / 品質及資料保護
 
