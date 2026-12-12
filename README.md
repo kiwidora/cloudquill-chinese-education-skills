@@ -226,14 +226,10 @@ The author has authorized MIT for the original instructions and documentation of
 本計畫現有 A1、A2 詞彙資源係以國家教育研究院（國教院，NAER）「臺灣華語文能力基準（TBCL）」詞表為基礎整理而成。A1：第1、1+、2級；A2增量：第2+、3、3+級；A2使用範圍為兩表聯集。分組及擴展形式屬 CloudQuill 教學應用整理，並非官方 TOCFL 詞彙分級。[國教院官方下載頁](https://coct.naer.edu.tw/page.jsp?ID=41) 說明新版及過去版本 TBCL 詞表採 CC BY（姓名標示）授權。
 According to the author, the existing A1 and A2 vocabulary resources were compiled from the Taiwan Benchmarks for the Chinese Language (TBCL) vocabulary lists developed by the National Academy for Educational Research (NAER). A1 groups Levels 1, 1+, and 2; the incremental A2 list groups Levels 2+, 3, and 3+; A2 uses their union. The grouping and expanded forms are CloudQuill pedagogical adaptations, not an official TOCFL vocabulary classification. The [official NAER download page](https://coct.naer.edu.tw/page.jsp?ID=41) identifies both current and previous TBCL vocabulary lists as CC BY (Attribution).
 
-作者確認詞表為自行加工整理，未引入受限制的第三方詞表。原始 TBCL 版次及 CC BY 授權版次仍待核實。
-
-The author confirms independent adaptation without restricted third-party vocabulary. The precise TBCL source edition and CC BY version remain to be verified.
-
 ## Stroke-count data provenance / 漢字筆畫數資料來源
 
-EDU-005 v1.0.3-rc.3 沿用 v1.0.2 的資料快照，使用作者於 2026-12-12 提供的整理資料；據作者說明，資料整理自中華民國教育部「國字標準字體筆順學習網」。現行快照包含 6,121 個不同漢字；此為 CloudQuill 整理檔的統計，不是教育部網站的官方收字數，也非官方逐字核驗結果。資料未包含筆順動畫、全筆順提示圖或字型檔。
+EDU-005 使用作者於 2026-12-12 的整理資料，資料整理自中華民國教育部「國字標準字體筆順學習網」。現行快照包含 6,121 個不同漢字；此為 CloudQuill 整理檔的統計，非教育部網站的官方收字數，也非官方逐字核驗結果。資料未包含筆順動畫、全筆順提示圖或字型檔。
 
-EDU-005 v1.0.3-rc.3 retains the v1.0.2 data snapshot provided on 2026-12-12, attributed by the author to the Ministry of Education, Republic of China (Taiwan), Learning Program for Stroke Order of Chinese Characters. The 6,121 distinct characters describe the CloudQuill snapshot, not the official site's inventory or an independently verified official dataset. No stroke-order animations, whole-character stroke-order illustrations or fonts are included.
+EDU-005 attributed by the author to the Ministry of Education, Republic of China (Taiwan), Learning Program for Stroke Order of Chinese Characters. The 6,121 distinct characters describe the CloudQuill snapshot, not the official site's inventory or an independently verified official dataset. No stroke-order animations, whole-character stroke-order illustrations or fonts are included.
 
 This independent educational project does not claim MOE, NAER, TOCFL, HSK or institutional endorsement. / 本專案為獨立教育資源，不代表教育部、國教院、TOCFL、HSK 或署名機構之官方認可。
