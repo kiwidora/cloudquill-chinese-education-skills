@@ -24,7 +24,7 @@ The catalog preserves the author-supplied EDU-001–004 release entries; check G
 | EDU-002 | [TOCFL A2 閱讀自學測驗](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-002-v1.0.1-rc.4) | TOCFL A2 Reading Practice | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-003 | [華語初級閱讀教材生成（含插圖）](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-003-v1.0.1-rc.4) | Beginner Chinese Reading Material | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開** |
-| EDU-005 | [繁體漢字筆畫查詢與比對](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-005-v1.0.4-rc.1) | Traditional Chinese Character Stroke Lookup and Comparison | `1.0.3-rc.3` | **Public preview / 公開試用（RC）** |
+| EDU-005 | [繁體漢字筆畫查詢與比對](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-005-v1.0.4-rc.1) | Traditional Chinese Character Stroke Lookup and Comparison | `1.0.4-rc.1` | **Public preview / 公開試用（RC）** |
 
 ## Available download / 現已開放下載
 
