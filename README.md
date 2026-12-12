@@ -37,7 +37,7 @@ The catalog preserves the author-supplied EDU-001–004 release entries; check G
 
 **TOCFL A1 Reading Practice** — Two image-based formats: choose a picture for a sentence, or a sentence for a picture. One question at a time.
 
-**[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-001-v1.0.1-rc.4/skill_edu001_1.0.1-rc.4.zip)** 
+- **[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-001-v1.0.1-rc.4/skill_edu001_1.0.1-rc.4.zip)** 
 - [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-001-v1.0.1-rc.4)
 
 使用範例 / Example: 開始 TOCFL A1 閱讀練習。
@@ -51,7 +51,7 @@ The catalog preserves the author-supplied EDU-001–004 release entries; check G
 
 **TOCFL A2 Reading Practice** — Five-question contextual word selection and paragraph completion sets, with feedback after submission.
 
-**[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-002-v1.0.1-rc.4/skill_edu002_1.0.1-rc.4.zip)** 
+- **[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-002-v1.0.1-rc.4/skill_edu002_1.0.1-rc.4.zip)** 
 - [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-002-v1.0.1-rc.4)
 
 使用範例 / Example: 開始 TOCFL A2 選詞填空。
@@ -65,7 +65,7 @@ The catalog preserves the author-supplied EDU-001–004 release entries; check G
 
 **Beginner Chinese Reading Material** — Generate a Traditional Chinese beginner passage, one line-art illustration and a three-category vocabulary audit from a topic and length.
 
-**[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-003-v1.0.1-rc.4/skill_edu003_1.0.1-rc.4.zip)** 
+- **[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-003-v1.0.1-rc.4/skill_edu003_1.0.1-rc.4.zip)** 
 - [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-003-v1.0.1-rc.4)
 
 使用範例 / Example: 去市場，A1，45–55字，含插圖。
