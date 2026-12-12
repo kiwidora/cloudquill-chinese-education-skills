@@ -106,7 +106,7 @@ No coding, local Python installation or API key is required for these web-based 
 
 ### Image-based skills / 含圖片技能注意事項
 
-圖片題型需要 AI 平台同時支援圖片生成、圖片檢查與程式執行。Claude 官方說明不提供一般插圖生成，因此請先嘗試 EDU-004；EDU-002 的完成段落及 EDU-003 經同意的純文字模式待AI平台圖片生成功能開放後再行使用。能上傳 ZIP 不等於能執行全部功能。
+圖片題型需要 AI 平台同時支援圖片生成、圖片檢查與程式執行。Claude 官方說明不提供一般插圖生成，因此請先嘗試 EDU-004、EDU-002 的完成段落及 EDU-003 純文字模式，其他圖文題型請待AI平台圖片生成功能開放後再行使用。能上傳 ZIP 不等於能執行全部功能。
 
 Image-based tasks need real image generation, inspection and code execution. Claude does not offer ordinary illustration generation according to its official help page; prioritize EDU-004 on Claude. EDU-002 paragraph completion and EDU-003 explicitly agreed text-only mode are possible future test targets, not verified host support. Skill upload alone does not guarantee full functionality.
 
