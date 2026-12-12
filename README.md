@@ -61,9 +61,9 @@ No coding, local Python installation or API key is required for these web-based 
 | [Muse (Meta)](https://muse.ai/) | Limited free usage / 免費額度（依地區） | Optional / 可選付費 | Download the CloudQuill Skills ZIP and try uploading the skill / 下載 CloudQuill Skills ZIP 檔後，嘗試上傳至 Muse（依帳號功能及上傳格式） |
 | [ChatGPT](https://chatgpt.com/) | Skill ZIP installation unavailable / 暫不支援技能 ZIP 安裝 | Eligible Business, Enterprise, Healthcare, Edu / 符合資格的工作區 | Download the CloudQuill Skills ZIP and upload it to the AI platform / 下載 CloudQuill Skills ZIP 檔後，直接上傳至 AI 平台 |
 
-平台功能依 2026-12-12 查閱之官方說明及使用者查核資訊整理，並非 EDU-004 跨平台實機驗收結果。Muse 的自訂技能上傳功能係依作者查核回報列入，實際 ZIP 格式及功能仍須確認。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
+平台功能依 2026-12-12 查閱之官方說明及使用者查核資訊整理。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
 
-Platform capabilities are based on official documentation consulted on 2026-12-12 and user-reported availability, not on completed EDU-004 end-to-end tests across all platforms. Muse custom-skill upload is included based on the author’s report; acceptance of this ZIP and full functionality still need testing. Free usage limits, regions, account eligibility, workspace permissions and rollouts may differ. A ChatGPT Plus or Pro subscription alone does not guarantee access to skill ZIP installation.
+Platform capabilities are based on official documentation consulted on 2026-12-12 and user-reported availability. Free usage limits, regions, account eligibility, workspace permissions and rollouts may differ. A ChatGPT Plus or Pro subscription alone does not guarantee access to skill ZIP installation.
 
 ### 1. Claude — 免費或付費 / Free or paid
 
@@ -124,7 +124,7 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 | 以經 | 已經 |
 | 努立 | 努力 |
 
-> **Compatibility / 相容性說明：** EDU-004 的 ZIP 與本機程式結構檢查已完成；Claude、Gemini、Muse 的完整安裝／功能驗收尚未完成。長文或多篇文本的完整驗證須具備相應的程式執行能力，未執行驗證時必須說明限制。未發布的 EDU-001～003 仍需分別確認詞表、圖片及程式能力，不能由 EDU-004 的結果推定相容性。 / Package and local structural checks are complete. Full platform-specific installation and functional acceptance on Claude, Gemini and Muse are not yet complete. Long or multi-text review requires suitable code execution for full validation; disclose any limitations. Upcoming EDU-001–003 require separate compatibility checks, including vocabulary, images and code where applicable.
+> **Compatibility / 相容性說明：** 
 
 ## Quality and privacy / 品質及資料保護
 
