@@ -236,9 +236,4 @@ EDU-005 v1.0.3-rc.3 沿用 v1.0.2 的資料快照，使用作者於 2026-12-12 �
 
 EDU-005 v1.0.3-rc.3 retains the v1.0.2 data snapshot provided on 2026-12-12, attributed by the author to the Ministry of Education, Republic of China (Taiwan), Learning Program for Stroke Order of Chinese Characters. The 6,121 distinct characters describe the CloudQuill snapshot, not the official site's inventory or an independently verified official dataset. No stroke-order animations, whole-character stroke-order illustrations or fonts are included.
 
-- [教育部國字標準字體筆順學習網 / MOE source website](https://stroke-order.learningweb.moe.edu.tw/)
-- [教育部網站版權說明 / MOE copyright statement](https://stroke-order.learningweb.moe.edu.tw/page.jsp?ID=52)
-
-教育部網站對筆順動畫及全筆順提示明列 CC BY-NC-ND 3.0 臺灣版授權；此聲明不構成對 CloudQuill 整理的完整筆畫數資料表的再散布許可。須另確認適用條件後才開放完整資料包。/ The MOE statement explicitly licenses the animations and whole-character stroke-order prompts under CC BY-NC-ND 3.0 Taiwan. It does not establish permission for redistribution of the full compiled stroke-count table. Applicable conditions must be confirmed before the complete package is released.
-
 This independent educational project does not claim MOE, NAER, TOCFL, HSK or institutional endorsement. / 本專案為獨立教育資源，不代表教育部、國教院、TOCFL、HSK 或署名機構之官方認可。
