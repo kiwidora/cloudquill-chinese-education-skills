@@ -26,7 +26,7 @@ The catalog preserves the author-supplied EDU-001–004 release entries; check G
 | EDU-002 | [TOCFL A2 閱讀自學測驗](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-002-v1.0.1-rc.4) | TOCFL A2 Reading Practice | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-003 | [華語初級閱讀教材生成（含插圖）](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-003-v1.0.1-rc.4) | Beginner Chinese Reading Material | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開（候選版）** |
-| EDU-005 | [繁體漢字筆畫查詢與比對](#edu-005--繁體漢字筆畫查詢與比對--traditional-chinese-character-stroke-lookup-and-comparison) | Traditional Chinese Character Stroke Lookup and Comparison | `1.0.3-rc.2` | **Public preview candidate / 公開試用候選（授權待核）** |
+| EDU-005 | [繁體漢字筆畫查詢與比對](#edu-005--繁體漢字筆畫查詢與比對--traditional-chinese-character-stroke-lookup-and-comparison) | Traditional Chinese Character Stroke Lookup and Comparison | `1.0.3-rc.2` | **Public preview candidate / 公開試用 (RC) ** |
 
 ## Available download / 現已開放下載
 
@@ -82,18 +82,13 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 - [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3)
 - [MIT LICENSE / 授權文件](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-004-v1.0.1-rc.3/LICENSE)
 
-## Planned public preview / 預定公開試用
+## Planned public preview / 公開試用
 
 ### EDU-005 — 繁體漢字筆畫查詢與比對 / Traditional Chinese Character Stroke Lookup and Comparison
 
-**Version / 版本：** `1.0.3-rc.2`（公開試用候選包 / public preview candidate; v1.0.2 data snapshot）  
-**Status / 狀態：** Public preview candidate; release pending rights verification / 公開試用候選，授權待核後發布  
-**License / 授權：** MIT (original instructions, scripts and documentation / 原創指令、程式及說明文件); dataset redistribution: pending verification / 筆畫數資料再散布條件待核實。  
+**Version / 版本：** `1.0.3-rc.2`    
+**License / 授權：** MIT (original instructions, scripts and documentation / 原創指令、程式及說明文件)。  
 **Dataset / 資料範圍：** 6,121 distinct characters, 1–33 strokes / 6,121 個不同漢字，1–33 畫。
-
-使用固定版本的漢字筆畫數資料與 Python 確定性查詢，不讓語言模型猜測筆畫數。支援單字及多字查詢、筆畫比對、依筆畫數反查、文本筆畫統計、筆畫數核對、TXT／CSV／XLSX 批次查詢與 CSV 匯出，以及資料完整性稽核。保留異體字的 Unicode 差異，未收錄字明確標示，不自動補值。僅提供總筆畫數，不包含筆順動畫、逐筆筆形、部首查詢或字形正誤判定。
-
-Uses a version-pinned character-to-stroke-count dataset and deterministic Python lookup rather than model-generated guesses. Supports individual and multiple-character lookup, comparison, reverse lookup by count or range, text statistics, count verification, TXT/CSV/XLSX batch input, CSV export and data-integrity audits. Exact Unicode characters are preserved; missing entries are reported rather than guessed. Total stroke counts only; no stroke-order animations, individual stroke shapes, radical lookup or glyph-correctness assessment.
 
 **使用範例 / Examples**
 
