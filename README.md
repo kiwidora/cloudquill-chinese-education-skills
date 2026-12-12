@@ -49,6 +49,7 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 請下載技能專用 ZIP 檔，而非 GitHub 自動生成的 Source code ZIP。尚不支援技能檔案上傳的 AI 平台，可參考下方指令試用方式。
 
 **Three easy steps: Download → Upload → Use**
+
 No coding, local Python installation or API key is required for these web-based methods. Download the CloudQuill Skills ZIP linked above, upload it through the supported AI platform's skill upload menu (unzip first if a folder is required), and start a new chat to request the CloudQuill skill. Do not use GitHub's automatically generated source-code ZIP. If skill upload is unavailable, try the limited prompt-based method below.
 
 ### Platforms and plans / 平台與帳號方案
