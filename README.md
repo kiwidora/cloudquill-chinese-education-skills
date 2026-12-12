@@ -19,7 +19,7 @@ AI skills for Chinese language learning, teaching and assessment. Practical work
 | EDU-001 | TOCFL A1 閱讀自學測驗 | TOCFL A1 Reading Practice | — | Upcoming / 待發布 |
 | EDU-002 | TOCFL A2 閱讀自學測驗 | TOCFL A2 Reading Practice | — | Upcoming / 待發布 |
 | EDU-003 | 華語初級閱讀教材生成（含插圖） | Beginner Chinese Reading Material | — | Upcoming / 待發布 |
-| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開（候選版）** |
+| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開** |
 
 ## Available download / 現已開放下載
 
@@ -40,18 +40,15 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 
 ## Quick start / 快速安裝與使用（免程式設計）
 
-本資源庫面向華語學習者、教師及文學院學生。不需要學習程式設計、安裝 Python 或申請 API Key，即可嘗試以下網頁操作方式。
+本資源庫以華語學習者、教師及文學院學生為主要對象。使用者不需要學習程式設計、安裝 Python 或申請 API Key，即可嘗試以下操作方式。
 
 **簡單三步驟：下載 → 上傳 → 開始使用**
-
 1. 下載上方 CloudQuill Skills ZIP 檔（目前開放 EDU-004：`skill_edu004_1.0.1.zip`）。
 2. 在支援技能上傳的 AI 平台中，依下方步驟直接上傳 ZIP 檔；若平台要求資料夾，則先解壓縮再上傳。
 3. 開啟新對話，告訴 AI 要使用哪一項 CloudQuill 技能，再輸入您的文本。
-
 請下載技能專用 ZIP 檔，而非 GitHub 自動生成的 Source code ZIP。尚不支援技能檔案上傳的 AI 平台，可參考下方指令試用方式。
 
 **Three easy steps: Download → Upload → Use**
-
 No coding, local Python installation or API key is required for these web-based methods. Download the CloudQuill Skills ZIP linked above, upload it through the supported AI platform's skill upload menu (unzip first if a folder is required), and start a new chat to request the CloudQuill skill. Do not use GitHub's automatically generated source-code ZIP. If skill upload is unavailable, try the limited prompt-based method below.
 
 ### Platforms and plans / 平台與帳號方案
@@ -104,8 +101,6 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 1. 開啟 [Muse](https://muse.ai/)，登入帳號。/ Sign in to Muse.
 2. 下載上方 CloudQuill Skills ZIP 檔，依帳號中的技能上傳功能嘗試上傳；若平台要求其他格式，依畫面提示操作。/ Download the CloudQuill Skills ZIP and try uploading it using the skill upload feature available in your account. Follow the on-screen file-format requirements.
 3. 確認 Muse 已載入技能及其所需檔案，再開啟對話，輸入下方的使用範例。/ Confirm that Muse has loaded the skill and its required files, then try the example below in a chat.
-
-依作者查核回報，Muse 提供技能上傳功能。Meta 官方文件已說明免費用量及一般檔案上傳功能，但尚未明載本安裝包的匯入格式與完整執行方式。本專案的 ZIP 安裝及程式驗證尚未在 Muse 完成實機驗收。/ The author reports that Muse offers skill upload. Meta documents free usage and general file uploads, but does not specify how to import or run this package in full. EDU-004 ZIP installation and code validation on Muse have not yet been tested end to end.
 
 [官方使用說明 / Official usage information](https://www.meta.com/help/superintelligence/1331373868832401/) · [官方技能說明 / Official skill information](https://www.meta.com/en-gb/help/superintelligence/2797651547267109/)
 
