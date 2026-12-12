@@ -1,3 +1,5 @@
+<!-- DRAFT: use only after all three releases are actually published, exact version/file names verified, and the vocabulary attribution paragraph reconciled with verified source license. Not a statement of current publication. -->
+
 # CloudQuill Chinese Language Education Skills
 
 **CloudQuill 雲中語｜華語教育 AI 技能資源庫**
@@ -16,12 +18,51 @@ AI skills for Chinese language learning, teaching and assessment. Practical work
 
 | ID | 中文 | English | Version / 版本 | Status |
 |---|---|---|---|---|
-| EDU-001 | TOCFL A1 閱讀自學測驗 | TOCFL A1 Reading Practice | — | Upcoming / 待發布 |
-| EDU-002 | TOCFL A2 閱讀自學測驗 | TOCFL A2 Reading Practice | — | Upcoming / 待發布 |
-| EDU-003 | 華語初級閱讀教材生成（含插圖） | Beginner Chinese Reading Material | — | Upcoming / 待發布 |
-| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開** |
+| EDU-001 | [TOCFL A1 閱讀自學測驗](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-001-v1.0.1-rc.4) | TOCFL A1 Reading Practice | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
+| EDU-002 | [TOCFL A2 閱讀自學測驗](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-002-v1.0.1-rc.4) | TOCFL A2 Reading Practice | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
+| EDU-003 | [華語初級閱讀教材生成（含插圖）](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-003-v1.0.1-rc.4) | Beginner Chinese Reading Material | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
+| EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開（候選版）** |
 
 ## Available download / 現已開放下載
+
+### EDU-001 — TOCFL A1 閱讀自學測驗 / TOCFL A1 Reading Practice
+
+**Version / 版本:** `1.0.1-rc.4`  
+**License / 授權:** MIT (original work / 原創內容); CC BY (TBCL-derived vocabulary / 加工詞表; see NOTICE)
+
+閱讀句子選圖片、看圖片選句子；適合非母語學習者逐題練習。
+
+**TOCFL A1 Reading Practice** — Two image-based formats: choose a picture for a sentence, or a sentence for a picture. One question at a time.
+
+**[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-001-v1.0.1-rc.4/skill_edu001_1.0.1-rc.4.zip)** · [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-001-v1.0.1-rc.4)
+
+使用範例 / Example: 開始 TOCFL A1 閱讀練習。
+
+### EDU-002 — TOCFL A2 閱讀自學測驗 / TOCFL A2 Reading Practice
+
+**Version / 版本:** `1.0.1-rc.4`  
+**License / 授權:** MIT (original work / 原創內容); CC BY (TBCL-derived vocabulary / 加工詞表; see NOTICE)
+
+情境選詞填空與完成段落，每組五題，完成一組後訂正。
+
+**TOCFL A2 Reading Practice** — Five-question contextual word selection and paragraph completion sets, with feedback after submission.
+
+**[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-002-v1.0.1-rc.4/skill_edu002_1.0.1-rc.4.zip)** · [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-002-v1.0.1-rc.4)
+
+使用範例 / Example: 開始 TOCFL A2 選詞填空。
+
+### EDU-003 — 華語初級閱讀教材生成（含插圖） / Beginner Chinese Reading Material
+
+**Version / 版本:** `1.0.1-rc.4`  
+**License / 授權:** MIT (original work / 原創內容); CC BY (TBCL-derived vocabulary / 加工詞表; see NOTICE)
+
+依主題、字數及程度生成繁體短文、一幅黑白線條插圖和三類詞彙分析。
+
+**Beginner Chinese Reading Material** — Generate a Traditional Chinese beginner passage, one line-art illustration and a three-category vocabulary audit from a topic and length.
+
+**[Download skill / 下載技能安裝包](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-003-v1.0.1-rc.4/skill_edu003_1.0.1-rc.4.zip)** · [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-003-v1.0.1-rc.4)
+
+使用範例 / Example: 去市場，A1，45–55字，含插圖。
 
 ### EDU-004 — 中文錯別字檢查 / Chinese Typo Check
 
@@ -40,12 +81,14 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 
 ## Quick start / 快速安裝與使用（免程式設計）
 
-本資源庫以華語學習者、教師及文學院學生為主要對象。使用者不需要學習程式設計、安裝 Python 或申請 API Key，即可嘗試以下操作方式。
+本資源庫面向華語學習者、教師及文學院學生。不需要學習程式設計、安裝 Python 或申請 API Key，即可嘗試以下網頁操作方式。
 
 **簡單三步驟：下載 → 上傳 → 開始使用**
-1. 下載上方 CloudQuill Skills ZIP 檔（目前開放 EDU-004：`skill_edu004_1.0.1.zip`）。
+
+1. 下載上方 CloudQuill Skills ZIP 檔（選擇您需要的一項技能）。
 2. 在支援技能上傳的 AI 平台中，依下方步驟直接上傳 ZIP 檔；若平台要求資料夾，則先解壓縮再上傳。
 3. 開啟新對話，告訴 AI 要使用哪一項 CloudQuill 技能，再輸入您的文本。
+
 請下載技能專用 ZIP 檔，而非 GitHub 自動生成的 Source code ZIP。尚不支援技能檔案上傳的 AI 平台，可參考下方指令試用方式。
 
 **Three easy steps: Download → Upload → Use**
@@ -61,9 +104,18 @@ No coding, local Python installation or API key is required for these web-based 
 | [Muse (Meta)](https://muse.ai/) | Limited free usage / 免費額度（依地區） | Optional / 可選付費 | Download the CloudQuill Skills ZIP and try uploading the skill / 下載 CloudQuill Skills ZIP 檔後，嘗試上傳至 Muse（依帳號功能及上傳格式） |
 | [ChatGPT](https://chatgpt.com/) | Skill ZIP installation unavailable / 暫不支援技能 ZIP 安裝 | Eligible Business, Enterprise, Healthcare, Edu / 符合資格的工作區 | Download the CloudQuill Skills ZIP and upload it to the AI platform / 下載 CloudQuill Skills ZIP 檔後，直接上傳至 AI 平台 |
 
-平台功能依 2026-12-12 查閱之官方說明及使用者查核資訊整理。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
+平台功能依 2026-12-12 查閱之官方說明及使用者查核資訊整理，並非 CloudQuill 跨平台實機驗收結果。Muse 的自訂技能上傳功能係依作者查核回報列入，實際 ZIP 格式及功能仍須確認。免費帳號可能有用量限制；實際可用性取決於地區、帳號、管理員設定及功能開放進度。ChatGPT Plus 或 Pro 個人付費帳號不一定能上傳技能 ZIP 檔，請確認帳號是否提供技能上傳功能。
 
-Platform capabilities are based on official documentation consulted on 2026-12-12 and user-reported availability. Free usage limits, regions, account eligibility, workspace permissions and rollouts may differ. A ChatGPT Plus or Pro subscription alone does not guarantee access to skill ZIP installation.
+Platform capabilities are based on official documentation consulted on 2026-12-12 and user-reported availability, not on completed CloudQuill end-to-end tests across all platforms. Muse custom-skill upload is included based on the author’s report; acceptance of this ZIP and full functionality still need testing. Free usage limits, regions, account eligibility, workspace permissions and rollouts may differ. A ChatGPT Plus or Pro subscription alone does not guarantee access to skill ZIP installation.
+
+
+### Image-based skills / 含圖片技能注意事項
+
+圖片題型需要 AI 平台同時支援圖片生成、圖片檢查與程式執行。Claude 官方說明不提供一般插圖生成，因此優先嘗試 EDU-004；EDU-002 的完成段落及 EDU-003 經同意的純文字模式可侜為後續測試方向。能上傳 ZIP 不等於能執行全部功能。
+
+Image-based tasks need real image generation, inspection and code execution. Claude does not offer ordinary illustration generation according to its official help page; prioritize EDU-004 on Claude. EDU-002 paragraph completion and EDU-003 explicitly agreed text-only mode are possible future test targets, not verified host support. Skill upload alone does not guarantee full functionality.
+
+[Claude official image capability guide](https://support.claude.com/en/articles/9002504-can-claude-produce-images)
 
 ### 1. Claude — 免費或付費 / Free or paid
 
@@ -82,7 +134,7 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 
 1. 使用電腦瀏覽器登入 [Gemini](https://gemini.google.com/)。/ Open Gemini on a computer.
 2. 在側邊欄選 Customize（自訂）→ Skills（技能），選擇 Create → Upload。/ Open Customize → Skills and choose the upload option.
-3. 先嘗試上傳技能 ZIP；若不接受，解壓縮後選擇內含 `SKILL.md` 的 `cloudquill-chinese-typo-check` 資料夾。/ Try the ZIP; if it is not accepted, unzip it and upload the skill folder containing `SKILL.md`.
+3. 先嘗試上傳技能 ZIP；若不接受，解壓縮後選擇內含 `SKILL.md` 的 CloudQuill 技能資料夾。/ Try the ZIP; if it is not accepted, unzip it and upload the skill folder containing `SKILL.md`.
 4. 確認名稱、檔案及權限，建立並啟用技能，再以技能名稱或對話要求使用。/ Review and enable the skill, then ask Gemini to use it in chat.
 
 若沒有 Skills 選項、檔案匯入失敗，或無法執行內附的驗證程式，請不要視為安裝成功；可先使用 Claude，或採下方短文指令試用方式。/ If Skills is unavailable, import fails or the bundled validator cannot run, use Claude or the limited prompt-based trial below instead.
@@ -103,15 +155,17 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 2. 下載上方 CloudQuill Skills ZIP 檔，依帳號中的技能上傳功能嘗試上傳；若平台要求其他格式，依畫面提示操作。/ Download the CloudQuill Skills ZIP and try uploading it using the skill upload feature available in your account. Follow the on-screen file-format requirements.
 3. 確認 Muse 已載入技能及其所需檔案，再開啟對話，輸入下方的使用範例。/ Confirm that Muse has loaded the skill and its required files, then try the example below in a chat.
 
+依作者查核回報，Muse 提供技能上傳功能。Meta 官方文件已說明免費用量及一般檔案上傳功能，但尚未明載本安裝包的匯入格式與完整執行方式。本專案的 ZIP 安裝及程式驗證尚未在 Muse 完成實機驗收。/ The author reports that Muse offers skill upload. Meta documents free usage and general file uploads, but does not specify how to import or run this package in full. CloudQuill ZIP installation and code validation on Muse have not yet been tested end to end.
+
 [官方使用說明 / Official usage information](https://www.meta.com/help/superintelligence/1331373868832401/) · [官方技能說明 / Official skill information](https://www.meta.com/en-gb/help/superintelligence/2797651547267109/)
 
-### If upload is unavailable / 若無法上傳技能
+### EDU-004 only: If upload is unavailable / EDU-004 無法上傳技能時
 
 若帳號沒有技能上傳功能、檔案格式不相容或無法完整執行技能，可在一般 AI 對話（包括免費 ChatGPT）中貼上以下指令，再輸入待檢查的中文短文。這是簡化試用，不等同安裝完整技能。/ If skill upload is unavailable, the file format is unsupported, or the full skill cannot run, paste the following prompt into an ordinary AI chat (including free ChatGPT), then provide a short Chinese text. This is a limited trial, not equivalent to installing the full skill.
 
 > 只檢查中文錯別字。依上下文判斷有充分證據的漢字錯誤，僅作最小必要的等長漢字替換；保留繁簡字體、合法地區用字、專有名詞、引用、原意及格式。不要改寫、潤飾、翻譯或校正文法。以「原文錯別字｜建議正字」兩欄表格呈現；不確定的項目不當作確定錯字。只有完成全部核讀且無確定或未解決的錯誤時才回覆 No typos。若不能完整核讀，請說明限制。此方式不具備完整技能的程式驗證，不得宣稱已執行程式檢查。
 
-### Example / 使用範例
+### EDU-004 example / EDU-004 使用範例
 
 安裝或啟用後，直接輸入：/ Once installed or enabled, try:
 
@@ -124,7 +178,7 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 | 以經 | 已經 |
 | 努立 | 努力 |
 
-> **Compatibility / 相容性說明：** 
+> **Compatibility / 相容性說明：** EDU-004 的 ZIP 與本機程式結構檢查已完成；Claude、Gemini、Muse 的完整安裝／功能驗收尚未完成。長文或多篇文本的完整驗證須具備相應的程式執行能力，未執行驗證時必須說明限制。未發布的 EDU-001～003 仍需分別確認詞表、圖片及程式能力，不能由 EDU-004 的結果推定相容性。 / Package and local structural checks are complete. Full platform-specific installation and functional acceptance on Claude, Gemini and Muse are not yet complete. Long or multi-text review requires suitable code execution for full validation; disclose any limitations. EDU-001–003 require separate compatibility checks, including vocabulary, images and code where applicable.
 
 ## Quality and privacy / 品質及資料保護
 
@@ -140,6 +194,10 @@ This project is independent educational material. TOCFL and HSK references are d
 
 ## License and attribution / 授權與署名
 
+EDU-001–003 的原創技能指令、程式及說明文件亦已獲作者授權採 MIT，但不包含 TBCL 加工詞表；詞表保留國教院原有 CC BY 授權及來源聲明。
+
+The author has also authorized MIT for the original instructions, code and documentation of EDU-001–003. This excludes the TBCL-derived vocabulary, which retains applicable NAER CC BY terms and attribution.
+
 EDU-004 的原創技能指令、程式及說明文件採 [MIT License](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-004-v1.0.1-rc.3/LICENSE) 授權。Copyright (c) 2026 Hsieh, Chi-Yi（謝奇懿）。此授權範圍不包括其他技能的第三方詞表；詞表資源依其原有授權及來源聲明處理。
 
 The original skill instructions, code and documentation of EDU-004 are licensed under the [MIT License](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-004-v1.0.1-rc.3/LICENSE). Copyright (c) 2026 Hsieh, Chi-Yi. This license does not extend to third-party vocabulary resources in other skills, which remain subject to their respective licenses and attribution requirements.
@@ -148,3 +206,7 @@ The original skill instructions, code and documentation of EDU-004 are licensed 
 
 本計畫現有 A1、A2 詞彙資源係以國家教育研究院（國教院，NAER）「臺灣華語文能力基準（TBCL）」詞表為基礎整理而成。A1：第1、1+、2級；A2增量：第2+、3、3+級；A2使用範圍為兩表聯集。分組及擴展形式屬 CloudQuill 教學應用整理，並非官方 TOCFL 詞彙分級。[國教院官方下載頁](https://coct.naer.edu.tw/page.jsp?ID=41) 說明新版及過去版本 TBCL 詞表採 CC BY（姓名標示）授權。
 According to the author, the existing A1 and A2 vocabulary resources were compiled from the Taiwan Benchmarks for the Chinese Language (TBCL) vocabulary lists developed by the National Academy for Educational Research (NAER). A1 groups Levels 1, 1+, and 2; the incremental A2 list groups Levels 2+, 3, and 3+; A2 uses their union. The grouping and expanded forms are CloudQuill pedagogical adaptations, not an official TOCFL vocabulary classification. The [official NAER download page](https://coct.naer.edu.tw/page.jsp?ID=41) identifies both current and previous TBCL vocabulary lists as CC BY (Attribution).
+
+作者確認詞表為自行加工整理，未引入受限制的第三方詞表。原始 TBCL 版次及 CC BY 授權版次仍待核實。
+
+The author confirms independent adaptation without restricted third-party vocabulary. The precise TBCL source edition and CC BY version remain to be verified.
