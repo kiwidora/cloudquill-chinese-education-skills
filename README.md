@@ -26,7 +26,7 @@ The catalog preserves the author-supplied EDU-001–004 release entries; check G
 | EDU-002 | [TOCFL A2 閱讀自學測驗](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-002-v1.0.1-rc.4) | TOCFL A2 Reading Practice | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-003 | [華語初級閱讀教材生成（含插圖）](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-003-v1.0.1-rc.4) | Beginner Chinese Reading Material | `1.0.1-rc.4` | **Public preview / 公開試用（RC）** |
 | EDU-004 | [中文錯別字檢查](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3) | Chinese Typo Check | **`1.0.1-rc.3`** | **Released (RC) / 已公開（候選版）** |
-| EDU-005 | [繁體漢字筆畫查詢與比對](#edu-005--繁體漢字筆畫查詢與比對--traditional-chinese-character-stroke-lookup-and-comparison) | Traditional Chinese Character Stroke Lookup and Comparison | `1.0.3-rc.2` | **Public preview candidate / 公開試用 (RC) ** |
+| EDU-005 | [繁體漢字筆畫查詢與比對](#edu-005--繁體漢字筆畫查詢與比對--traditional-chinese-character-stroke-lookup-and-comparison) | Traditional Chinese Character Stroke Lookup and Comparison | `1.0.3-rc.3` | **Public preview candidate / 公開試用候選（授權待核）** |
 
 ## Available download / 現已開放下載
 
@@ -82,32 +82,37 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 - [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3)
 - [MIT LICENSE / 授權文件](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-004-v1.0.1-rc.3/LICENSE)
 
-## Planned public preview / 公開試用
+## Planned public preview / 預定公開試用
 
 ### EDU-005 — 繁體漢字筆畫查詢與比對 / Traditional Chinese Character Stroke Lookup and Comparison
 
-**Version / 版本：** `1.0.3-rc.2`    
-**License / 授權：** MIT (original instructions, scripts and documentation / 原創指令、程式及說明文件)。  
+**Version / 版本：** `1.0.3-rc.3`（LLM Agent 知識型技能 / LLM Agent knowledge skill; v1.0.2 data snapshot）  
+**Status / 狀態：** Public preview candidate; redistribution and platform acceptance pending / 公開試用候選，資料再散布及實機驗收待核  
+**License / 授權：** MIT (original instructions and documentation / 原創指令及說明文件); dataset redistribution: pending verification / 筆畫資料再散布條件待核。  
 **Dataset / 資料範圍：** 6,121 distinct characters, 1–33 strokes / 6,121 個不同漢字，1–33 畫。
+
+將漢字筆畫資料作為可由 LLM Agent 直接調用的知識資源。上傳 Skill 後以自然語言使用，Agent 依技能規約直接搜尋內附正向查字索引及反向筆畫分類表，不需 Python、程式執行、外部 API 或連接器。支援單字、多字查詢、詞組比對、依畫數反查、短文筆畫分析、筆畫核對、可讀的 TXT／CSV／XLSX 批次查詢及來源稽核；保留精確漢字，不猜測缺字。僅提供總筆畫數，非筆順、筆形、部首或字形正誤判定。
+
+An LLM Agent knowledge resource: upload the skill and ask in natural language. The agent directly reads or searches the included exact-character and stroke-count indexes. No Python, code execution, external API or connector is required. Supports lookup, comparison, reverse lookup, short-text analysis, verification, native-readable TXT/CSV/XLSX batches and source-audit reporting. Preserve exact characters and do not guess missing counts. Total stroke counts only; no stroke order, stroke shapes, radicals or glyph-correctness assessment.
 
 **使用範例 / Examples**
 
-- 查詢「毒、攪、竊、臺、台」的筆畫數。 / Look up the total stroke counts of these characters.
-- 列出 8 畫或 10–12 畫的漢字。 / Find characters with 8 or 10–12 strokes.
-- 統計指定中文文本的筆畫分布，分別列出已收錄與未收錄字。 / Analyze a Chinese text and distinguish covered from missing characters.
-- 核對漢字及所附筆畫數，輸出 CSV。 / Verify supplied counts and export CSV.
+- 查詢「毒、攪、竊、臺、台」的筆畫數，附來源紀錄序號。 / Look up these characters with source anchors.
+- 列出 23 畫漢字。 / List 23-stroke characters.
+- 比較「學習」及「研究」的總筆畫數，或分析指定課文的筆畫分布。 / Compare words or analyze a supplied passage.
+- 核對漢字及所附筆畫數。 / Verify supplied counts.
 
-**Runtime / 執行需求：** Python 3.9+ in the skill runtime; optional preinstalled `openpyxl` for XLSX input. The skill must be able to read its dataset and execute its bundled script. No external API or connector is required. / 技能執行環境須能讀取資料與執行 Python 3.9 以上程式；XLSX 讀取另需環境已具備 `openpyxl`。不需外部 API 或連接器。
+**Requirements / 使用需求：** A host that supports Skills and can read or exactly search its bundled reference files. No code execution required for EDU-005. Native file access and export vary by host; long/batch requests require bounded, source-anchored retrieval and explicit coverage reporting. / 平台須支援 Skills 並可讀取或精確搜尋技能資源；EDU-005 不需程式執行。讀取及匯出檔案視宿主能力；長文與批次需分組核對並報告覆蓋範圍。
 
-**Verification / 驗證：** The v1.0.3-rc.2 candidate passed all 36 local regression tests both before and after packaging, 6,129 source records, 6,121 distinct characters and zero internal count conflicts. This does not establish independent MOE verification, data accuracy, public redistribution permission or end-to-end compatibility across AI platforms. / v1.0.3-rc.2 候選包封裝前後本地回歸測試均為 36/36 通過，原始資料 6,129 筆、不同漢字 6,121 個、內部筆畫值衝突 0 筆。這不等於教育部逐字核驗、資料準確性認證、公開再散布許可或跨平台實機驗收。
+**Verification / 驗證：** 62 build-time checks passed; all 6,121 forward and reverse entries match the unchanged 6,129-record source, including source anchors and 33 stroke-count groups. ZIP validation and independent archive readback passed. This is not a live Agent test, deterministic runtime or official MOE verification. / 62 項建置檢查通過，正反向索引與 6,129 筆原始資料逐字一致，完整封裝及獨立讀回通過。並非 Agent 實機測試、確定性運算或教育部官方驗證。
 
-**Download / 下載：** 目前尚未開放完整資料包下載；待確認資料再散布條件及發布包後，請由 [GitHub Releases](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases) 查閱。 / The complete dataset-inclusive asset is not yet available. See GitHub Releases once redistribution conditions and the release package have been confirmed.
+**Download / 下載：** 完整資料包尚未開放公開下載；待資料再散布及實機驗收確認後，請由 [GitHub Releases](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases) 查閱。 / The data-inclusive asset is not yet offered for public download. See GitHub Releases after redistribution and platform acceptance are confirmed.
 
 `rc` denotes a release candidate. / `rc` 表示發布候選版本，並非正式穩定版。A GitHub pre-release is a public preview, not a stable release, even if its version does not contain `rc`. / GitHub Pre-release 亦表示公開試用，版號未含 `rc` 不代表已通過正式穩定版驗收。
 
 ## Quick start / 快速安裝與使用（免程式設計）
 
-本資源庫面向華語學習者、教師及文學院學生。若平台已具備所需技能與程式執行能力，不需要在自己的電腦安裝 Python 或申請 API Key，即可嘗試以下網頁操作方式。EDU-005 尚未開放下載。
+本資源庫面向華語學習者、教師及文學院學生。若平台具備各技能所需功能，不需要在自己的電腦安裝 Python 或申請 API Key，即可嘗試以下網頁操作方式。EDU-005 改為 Agent 直接讀取知識資源，不需要平台執行程式，目前完整資料包尚未開放下載。
 
 **簡單三步驟：下載 → 上傳 → 開始使用**
 
@@ -119,7 +124,7 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 
 **Three easy steps: Download → Upload → Use**
 
-No coding, local Python installation or API key is required for these web-based methods when the host provides the required skill and code-execution capabilities. EDU-005 is not yet available for download. Download the CloudQuill Skills ZIP linked above, upload it through the supported AI platform's skill upload menu (unzip first if a folder is required), and start a new chat to request the CloudQuill skill. Do not use GitHub's automatically generated source-code ZIP. If skill upload is unavailable, try the limited prompt-based method below.
+No coding, local Python installation or API key is required for these web-based methods when the host provides each skill's required capabilities. EDU-005 uses native Agent reference retrieval without code execution; its full data-inclusive package is not yet available for public download. Download the CloudQuill Skills ZIP linked above, upload it through the supported AI platform's skill upload menu (unzip first if a folder is required), and start a new chat to request the CloudQuill skill. Do not use GitHub's automatically generated source-code ZIP. If skill upload is unavailable, try the limited prompt-based method below.
 
 ### Platforms and plans / 平台與帳號方案
 
@@ -137,9 +142,9 @@ Platform capabilities are based on official documentation consulted on 2026-12-1
 
 ### Image-based skills / 含圖片技能注意事項
 
-圖片題型需要 AI 平台同時支援圖片生成、圖片檢查與程式執行。Claude 官方說明不提供一般插圖生成，因此優先嘗試 EDU-004；EDU-005 不需要圖片生成，但仍須在開放下載後確認資料存取及 Python 執行能力；EDU-002 的完成段落及 EDU-003 經同意的純文字模式可作為後續測試方向。能上傳 ZIP 不等於能執行全部功能。
+圖片題型需要 AI 平台同時支援圖片生成、圖片檢查與程式執行。Claude 官方說明不提供一般插圖生成，因此優先嘗試 EDU-004；EDU-005 不需要圖片生成或程式執行，須確認 Agent 可讀取並精確檢索知識資料；EDU-002 的完成段落及 EDU-003 經同意的純文字模式可作為後續測試方向。能上傳 ZIP 不等於能執行全部功能。
 
-Image-based tasks need real image generation, inspection and code execution. Claude does not offer ordinary illustration generation according to its official help page; prioritize EDU-004 on Claude. EDU-005 does not require image generation, but its data access and Python execution must still be tested when a release is available. EDU-002 paragraph completion and EDU-003 explicitly agreed text-only mode are possible future test targets, not verified host support. Skill upload alone does not guarantee full functionality.
+Image-based tasks need real image generation, inspection and code execution. Claude does not offer ordinary illustration generation according to its official help page; prioritize EDU-004 on Claude. EDU-005 requires neither image generation nor code execution; its Agent reference retrieval and calculation accuracy still need host-specific acceptance. EDU-002 paragraph completion and EDU-003 explicitly agreed text-only mode are possible future test targets, not verified host support. Skill upload alone does not guarantee full functionality.
 
 [Claude official image capability guide](https://support.claude.com/en/articles/9002504-can-claude-produce-images)
 
@@ -208,7 +213,7 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 
 ### EDU-005 example / EDU-005 使用範例（待公開試用）
 
-在可存取資料與執行程式的環境啟用技能後，可輸入：/ When the skill is available and enabled in a runtime with data access and code execution, try:
+在可直接讀取技能參考資料的 Agent 中啟用技能後，可輸入：/ When enabled in an Agent that can read its reference files directly, try:
 
 > 請使用 CloudQuill 繁體漢字筆畫查詢與比對技能，查詢「毒、攪、竊、臺、台」的總筆畫數，並標示資料來源。
 
@@ -222,11 +227,11 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 | 臺 | 14 |
 | 台 | 5 |
 
-若平台不能執行程式或讀取完整資料，不可將一般對話的估計值視為 EDU-005 查詢結果；本技能沒有不依賴資料的 prompt-only 等效模式。/ If the platform cannot run the script or read the full dataset, do not treat ordinary chat estimates as EDU-005 results. No equivalent data-free prompt-only mode is provided.
+EDU-005 不需要程式執行；若平台不能完整讀取目標資料列或精確搜尋，須標明未核實，不能以一般對話估計值替代。長文計算與跨平台查詢仍需實機測試。 / EDU-005 does not require code execution. If the host cannot retrieve an exact, complete reference row, mark the result unverified; do not substitute a chat estimate. Long-text arithmetic and cross-platform retrieval still require live testing.
 
 ## Quality and privacy / 品質及資料保護
 
-Deterministic checks validate structural/lexical or source-anchor constraints. Natural-language and image reviews remain separate and probabilistic. The project does not claim official examination equivalence or certified proficiency. Missing dependencies and failed checks must not silently produce validated learning materials. EDU-005 computes only from its pinned dataset, reports uncovered characters separately, and does not automatically use external connectors or APIs. It is not an official Ministry of Education service. / EDU-005 僅依固定資料版本運算，分開列示未收錄字，預設不使用外部連接器或 API；並非教育部官方服務。 Do not post identifiable student work, access tokens or confidential materials in public issues.
+Deterministic checks validate structural/lexical or source-anchor constraints. Natural-language and image reviews remain separate and probabilistic. The project does not claim official examination equivalence or certified proficiency. Missing dependencies and failed checks must not silently produce validated learning materials. EDU-005 grounds Agent lookup and analysis only in its pinned dataset, reports uncovered characters separately, and does not automatically use external connectors or APIs. It is not an official Ministry of Education service. / EDU-005 僅依固定資料版本查詢與分析，分開列示未收錄字，預設不使用外部連接器或 API；並非教育部官方服務。 Do not post identifiable student work, access tokens or confidential materials in public issues.
 
 ## Versions / 版本與更新
 
@@ -246,9 +251,9 @@ EDU-004 的原創技能指令、程式及說明文件採 [MIT License](https://g
 
 The original skill instructions, code and documentation of EDU-004 are licensed under the [MIT License](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-004-v1.0.1-rc.3/LICENSE). Copyright (c) 2026 Hsieh, Chi-Yi. This license does not extend to third-party vocabulary resources in other skills, which remain subject to their respective licenses and attribution requirements.
 
-EDU-005 的原創技能指令、程式及說明文件經作者確認採 MIT License。Copyright (c) 2026 Hsieh, Chi-Yi（謝奇懿）。MIT 不涵蓋教育部來源筆畫數資料及其衍生資料內容，詳見技能包內 LICENSE 與 NOTICE.md。完整資料包的公開再散布條件尚待核實；本資源庫暫不提供該資料包的公開下載。
+EDU-005 本版原創技能指令及說明文件經作者確認採 MIT License（本版不含執行程式）。Copyright (c) 2026 Hsieh, Chi-Yi（謝奇懿）。MIT 不涵蓋教育部來源筆畫數資料及其衍生資料內容，詳見技能包內 LICENSE 與 NOTICE.md。完整資料包的公開再散布條件尚待核實；本資源庫暫不提供該資料包的公開下載。
 
-The author has authorized MIT for the original instructions, scripts and documentation of EDU-005. Copyright (c) 2026 Hsieh, Chi-Yi. The grant excludes MOE-derived stroke-count data and derived data content; see LICENSE and NOTICE.md in the skill package. Redistribution conditions for the complete dataset-inclusive package remain unverified; it is not offered for public download here.
+The author has authorized MIT for the original instructions and documentation of this EDU-005 edition (no executable code bundled). Copyright (c) 2026 Hsieh, Chi-Yi. The grant excludes MOE-derived stroke-count data and derived data content; see LICENSE and NOTICE.md in the skill package. Redistribution conditions for the complete dataset-inclusive package remain unverified; it is not offered for public download here.
 
 ## Vocabulary provenance / 詞表來源
 
@@ -261,9 +266,9 @@ The author confirms independent adaptation without restricted third-party vocabu
 
 ## Stroke-count data provenance / 漢字筆畫數資料來源
 
-EDU-005 v1.0.3-rc.2 沿用 v1.0.2 的資料快照，使用作者於 2026-12-12 提供的整理資料；據作者說明，資料整理自中華民國教育部「國字標準字體筆順學習網」。現行快照包含 6,121 個不同漢字；此為 CloudQuill 整理檔的統計，不是教育部網站的官方收字數，也非官方逐字核驗結果。資料未包含筆順動畫、全筆順提示圖或字型檔。
+EDU-005 v1.0.3-rc.3 沿用 v1.0.2 的資料快照，使用作者於 2026-12-12 提供的整理資料；據作者說明，資料整理自中華民國教育部「國字標準字體筆順學習網」。現行快照包含 6,121 個不同漢字；此為 CloudQuill 整理檔的統計，不是教育部網站的官方收字數，也非官方逐字核驗結果。資料未包含筆順動畫、全筆順提示圖或字型檔。
 
-EDU-005 v1.0.3-rc.2 retains the v1.0.2 data snapshot provided on 2026-12-12, attributed by the author to the Ministry of Education, Republic of China (Taiwan), Learning Program for Stroke Order of Chinese Characters. The 6,121 distinct characters describe the CloudQuill snapshot, not the official site's inventory or an independently verified official dataset. No stroke-order animations, whole-character stroke-order illustrations or fonts are included.
+EDU-005 v1.0.3-rc.3 retains the v1.0.2 data snapshot provided on 2026-12-12, attributed by the author to the Ministry of Education, Republic of China (Taiwan), Learning Program for Stroke Order of Chinese Characters. The 6,121 distinct characters describe the CloudQuill snapshot, not the official site's inventory or an independently verified official dataset. No stroke-order animations, whole-character stroke-order illustrations or fonts are included.
 
 - [教育部國字標準字體筆順學習網 / MOE source website](https://stroke-order.learningweb.moe.edu.tw/)
 - [教育部網站版權說明 / MOE copyright statement](https://stroke-order.learningweb.moe.edu.tw/page.jsp?ID=52)
