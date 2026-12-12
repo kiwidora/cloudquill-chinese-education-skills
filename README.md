@@ -80,8 +80,6 @@ Identify genuine Chinese-character typos and suggest minimal corrections without
 - [Release information / 版本資訊](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/tag/edu-004-v1.0.1-rc.3)
 - [MIT LICENSE / 授權文件](https://github.com/kiwidora/cloudquill-chinese-education-skills/releases/download/edu-004-v1.0.1-rc.3/LICENSE)
 
-## Planned public preview / 預定公開試用
-
 ### EDU-005 — 繁體漢字筆畫查詢與比對 / Traditional Chinese Character Stroke Lookup and Comparison
 
 **Version / 版本：** `1.0.3-rc.3 
