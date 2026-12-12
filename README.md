@@ -172,7 +172,7 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 
 > 請使用 CloudQuill 中文錯別字檢查技能，只檢查錯別字：我以經完成今天的作業，明天會繼續努立學習。
 
-預期範例輸出：/ Illustrative expected output (not a test result):
+預期結果：/ Illustrative expected output (not a test result):
 
 | 原文錯別字 | 建議正字 |
 |---|---|
@@ -197,7 +197,7 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 
 ## Quality and privacy / 品質及資料保護
 
-Deterministic checks validate structural/lexical or source-anchor constraints. Natural-language and image reviews remain separate and probabilistic. The project does not claim official examination equivalence or certified proficiency. Missing dependencies and failed checks must not silently produce validated learning materials. EDU-005 grounds Agent lookup and analysis only in its pinned dataset, reports uncovered characters separately, and does not automatically use external connectors or APIs. It is not an official Ministry of Education service. / EDU-005 僅依固定資料版本查詢與分析，分開列示未收錄字，預設不使用外部連接器或 API；並非教育部官方服務。 Do not post identifiable student work, access tokens or confidential materials in public issues.
+Deterministic checks validate structural/lexical or source-anchor constraints. Natural-language and image reviews remain separate and probabilistic. The project does not claim official examination equivalence or certified proficiency. Missing dependencies and failed checks must not silently produce validated learning materials. EDU-005 grounds Agent lookup and analysis only in its pinned dataset, reports uncovered characters separately, and does not automatically use external connectors or APIs. It is not an official Ministry of Education service. （EDU-005 僅依固定資料版本查詢與分析，分開列示未收錄字，預設不使用外部連接器或 API；並非教育部官方服務。） Do not post identifiable student work, access tokens or confidential materials in public issues.
 
 ## Versions / 版本與更新
 
@@ -224,6 +224,7 @@ The author has authorized MIT for the original instructions and documentation of
 ## Vocabulary provenance / 詞表來源
 
 本計畫現有 A1、A2 詞彙資源係以國家教育研究院（國教院，NAER）「臺灣華語文能力基準（TBCL）」詞表為基礎整理而成。A1：第1、1+、2級；A2增量：第2+、3、3+級；A2使用範圍為兩表聯集。分組及擴展形式屬 CloudQuill 教學應用整理，並非官方 TOCFL 詞彙分級。[國教院官方下載頁](https://coct.naer.edu.tw/page.jsp?ID=41) 說明新版及過去版本 TBCL 詞表採 CC BY（姓名標示）授權。
+
 According to the author, the existing A1 and A2 vocabulary resources were compiled from the Taiwan Benchmarks for the Chinese Language (TBCL) vocabulary lists developed by the National Academy for Educational Research (NAER). A1 groups Levels 1, 1+, and 2; the incremental A2 list groups Levels 2+, 3, and 3+; A2 uses their union. The grouping and expanded forms are CloudQuill pedagogical adaptations, not an official TOCFL vocabulary classification. The [official NAER download page](https://coct.naer.edu.tw/page.jsp?ID=41) identifies both current and previous TBCL vocabulary lists as CC BY (Attribution).
 
 ## Stroke-count data provenance / 漢字筆畫數資料來源
