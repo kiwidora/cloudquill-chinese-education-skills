@@ -106,7 +106,7 @@ No coding, local Python installation or API key is required for these web-based 
 
 ### Image-based skills / 含圖片技能注意事項
 
-圖片題型需要 AI 平台同時支援圖片生成、圖片檢查與程式執行。Claude 官方說明不提供一般插圖生成，因此優先嘗試 EDU-004；EDU-002 的完成段落及 EDU-003 經同意的純文字模式可侜為後續測試方向。能上傳 ZIP 不等於能執行全部功能。
+圖片題型需要 AI 平台同時支援圖片生成、圖片檢查與程式執行。Claude 官方說明不提供一般插圖生成，因此請先嘗試 EDU-004；EDU-002 的完成段落及 EDU-003 經同意的純文字模式待AI平台圖片生成功能開放後再行使用。能上傳 ZIP 不等於能執行全部功能。
 
 Image-based tasks need real image generation, inspection and code execution. Claude does not offer ordinary illustration generation according to its official help page; prioritize EDU-004 on Claude. EDU-002 paragraph completion and EDU-003 explicitly agreed text-only mode are possible future test targets, not verified host support. Skill upload alone does not guarantee full functionality.
 
@@ -149,8 +149,6 @@ Gemini is transitioning from Gems to Skills. Try the following if Skills is avai
 1. 開啟 [Muse](https://muse.ai/)，登入帳號。/ Sign in to Muse.
 2. 下載上方 CloudQuill Skills ZIP 檔，依帳號中的技能上傳功能嘗試上傳；若平台要求其他格式，依畫面提示操作。/ Download the CloudQuill Skills ZIP and try uploading it using the skill upload feature available in your account. Follow the on-screen file-format requirements.
 3. 確認 Muse 已載入技能及其所需檔案，再開啟對話，輸入下方的使用範例。/ Confirm that Muse has loaded the skill and its required files, then try the example below in a chat.
-
-依作者查核回報，Muse 提供技能上傳功能。Meta 官方文件已說明免費用量及一般檔案上傳功能，但尚未明載本安裝包的匯入格式與完整執行方式。本專案的 ZIP 安裝及程式驗證尚未在 Muse 完成實機驗收。/ The author reports that Muse offers skill upload. Meta documents free usage and general file uploads, but does not specify how to import or run this package in full. CloudQuill ZIP installation and code validation on Muse have not yet been tested end to end.
 
 [官方使用說明 / Official usage information](https://www.meta.com/help/superintelligence/1331373868832401/) · [官方技能說明 / Official skill information](https://www.meta.com/en-gb/help/superintelligence/2797651547267109/)
 
